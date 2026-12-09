@@ -3,115 +3,120 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#071226">
-<title>Palash Ai — Your AI Workspace</title>
+<title>Palash Ai</title>
 <style>
-:root{--bg:#071226;--panel:#101f3c;--panel2:#0b1931;--line:#203b68;--blue:#398bff;--cyan:#69d5ff;--muted:#9fb2d1;--white:#f5f8ff}
 *{box-sizing:border-box}
-body{margin:0;background:radial-gradient(circle at 15% 0%,#132d59 0,transparent 35%),linear-gradient(145deg,#050b18,#09172e 55%,#071226);color:var(--white);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
-header{border-bottom:1px solid #1c3762;background:#08152be8;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
-.nav{max-width:1100px;margin:auto;padding:15px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{font-size:25px;font-weight:850;letter-spacing:-1px;color:#fff}.brand span{color:var(--cyan);text-shadow:0 0 18px #398bff}
-.status{font-size:12px;color:#b8c9e5;border:1px solid #2a4774;border-radius:99px;padding:7px 11px}
-main{max-width:1100px;margin:auto;padding:38px 20px 60px}
-.hero{text-align:center;padding:24px 10px 32px}
-.eyebrow{color:var(--cyan);font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
-h1{font-size:clamp(34px,6vw,58px);line-height:1.08;margin:12px 0;background:linear-gradient(90deg,#fff,#7bcaff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:var(--muted);font-size:16px;max-width:620px;margin:0 auto;line-height:1.7}
-.layout{display:grid;grid-template-columns:290px 1fr;gap:20px;align-items:start}
-.card{background:linear-gradient(160deg,#112344eF,#0b1930);border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 50px #0003}
-.sidebar{padding:18px}
-.section-label{font-size:12px;color:#89a5ce;font-weight:750;letter-spacing:1.3px;margin:4px 8px 13px}
-.tool{width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:13px 14px;margin:5px 0;border:1px solid transparent;border-radius:13px;background:transparent;color:#e8f1ff;font-size:15px;cursor:pointer}
-.tool:hover{background:#172e52}.tool.active{background:linear-gradient(100deg,#174a91,#15325d);border-color:#397ed0}
-.tool .ico{font-size:20px;width:25px;text-align:center}
-.tool small{display:block;color:#9bb0d0;font-size:11px;margin-top:2px}
-.maincard{padding:24px}
-.mainhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
-h2{font-size:22px;margin:0}
-.pill{font-size:11px;color:#9edcff;border:1px solid #2c5b8a;border-radius:99px;padding:6px 10px}
-.hint{color:var(--muted);font-size:13px;line-height:1.6;margin:9px 0 20px}
-label{display:block;font-size:13px;color:#c4d4ed;margin-bottom:9px}
-textarea{width:100%;min-height:155px;resize:vertical;background:#07152a;border:1px solid #29466f;border-radius:14px;padding:16px;color:#fff;font:inherit;line-height:1.6;outline:none}
-textarea:focus{border-color:#56aaff;box-shadow:0 0 0 3px #398bff20}
-.actions{display:flex;gap:10px;align-items:center;margin-top:13px;flex-wrap:wrap}
-button{font:inherit}
-.primary{border:0;border-radius:12px;padding:12px 22px;background:linear-gradient(100deg,#1877ed,#5a62f4);color:#fff;font-weight:750;cursor:pointer;box-shadow:0 8px 24px #1765ce44}
-.primary:disabled{opacity:.6;cursor:wait}
-.secondary{border:1px solid #34517d;border-radius:12px;padding:11px 15px;background:#102341;color:#d5e5ff;cursor:pointer}
-.output{margin-top:22px;border:1px solid #29466f;background:#07152a;border-radius:14px;min-height:110px;padding:16px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.7;color:#e7f1ff}
-.output:empty:before{content:"তোমার AI উত্তর এখানে দেখা যাবে…";color:#7189ad}
-.note{margin-top:14px;color:#8299bb;font-size:12px;line-height:1.6}
-.coming{display:none;padding:18px;border:1px dashed #36557f;border-radius:14px;color:#b8c9e5;line-height:1.7}
-footer{text-align:center;color:#7289ad;font-size:12px;padding:25px 15px}
-@media(max-width:760px){.layout{grid-template-columns:1fr}.sidebar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}.section-label{grid-column:1/-1}.tool{padding:11px 9px;font-size:13px}.maincard{padding:18px}main{padding:25px 13px 45px}.hero{padding-top:15px}}
+body{margin:0;background:#070d1d;color:white;font-family:Arial,sans-serif}
+header{padding:22px;text-align:center;background:#101c38;border-bottom:1px solid #244b91}
+.logo{font-size:30px;font-weight:bold;color:#56a8ff}
+main{max-width:850px;margin:30px auto;padding:18px}
+.hero{text-align:center;padding:25px 10px}
+h1{font-size:32px;color:#65adff}
+p{color:#b8c8e5;line-height:1.6}
+.tools{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:25px 0}
+.tool{background:#142342;border:1px solid #294c82;border-radius:14px;padding:18px;text-align:center;cursor:pointer;color:white;font-size:16px}
+.tool.active{border:2px solid #55aaff;background:#1b3764}
+.panel{background:#101c35;border:1px solid #29436d;padding:20px;border-radius:16px}
+textarea{width:100%;height:130px;background:#071329;color:white;border:1px solid #385783;border-radius:10px;padding:14px;font-size:16px;resize:vertical}
+button{background:#1678ed;color:white;border:0;border-radius:10px;padding:14px 24px;font-size:16px;cursor:pointer;margin-top:12px;width:100%}
+button:disabled{opacity:.6}
+#result{white-space:pre-wrap;line-height:1.7;margin-top:18px;background:#071329;padding:15px;border-radius:10px;min-height:50px;overflow-wrap:anywhere}
+footer{text-align:center;color:#8295b5;padding:25px;font-size:13px}
 </style>
 </head>
 <body>
-<header><div class="nav"><div class="brand">✦ Palash <span>Ai</span></div><div class="status">● AI Workspace</div></div></header>
+<header><div class="logo">✨ Palash Ai</div></header>
 <main>
-<section class="hero"><div class="eyebrow">CREATE • WRITE • IMAGINE</div><h1>Your AI World Starts Here</h1><p>এক জায়গায় তোমার AI সহকারী। প্রশ্ন করো, লেখা তৈরি করো, আর নতুন আইডিয়া নিয়ে কাজ শুরু করো।</p></section>
-<div class="layout">
-<aside class="card sidebar">
-<div class="section-label">AI TOOLS</div>
-<button class="tool active" data-tool="chat"><span class="ico">💬</span><span>AI Chat<small>প্রশ্ন করো, উত্তর পাও</small></span></button>
-<button class="tool" data-tool="writing"><span class="ico">✍️</span><span>AI Writing<small>লেখা ও আইডিয়া তৈরি</small></span></button>
-<button class="tool" data-tool="image"><span class="ico">🎨</span><span>AI Image<small>শিগগিরই যুক্ত হবে</small></span></button>
-<button class="tool" data-tool="video"><span class="ico">🎬</span><span>AI Video<small>শিগগিরই যুক্ত হবে</small></span></button>
-<button class="tool" data-tool="drama"><span class="ico">🎭</span><span>Drama Maker<small>শিগগিরই যুক্ত হবে</small></span></button>
-<button class="tool" data-tool="photo"><span class="ico">📸</span><span>Photo Edit<small>শিগগিরই যুক্ত হবে</small></span></button>
-</aside>
-<section class="card maincard">
-<div id="activePanel">
-<div class="mainhead"><h2 id="toolTitle">💬 AI Chat</h2><span class="pill">Gemini powered</span></div>
-<p class="hint" id="toolHint">যেকোনো প্রশ্ন বাংলায় বা ইংরেজিতে লিখে Generate চাপো।</p>
-<label for="prompt">তোমার বার্তা</label>
-<textarea id="prompt" placeholder="যেমন: বাংলাদেশের সুন্দর জায়গা সম্পর্কে বলো…"></textarea>
-<div class="actions"><button class="primary" id="generateBtn">✦ Generate</button><button class="secondary" id="clearBtn">মুছে ফেলো</button></div>
-<div class="output" id="result" aria-live="polite"></div>
-<p class="note">নোট: AI ব্যবহারে API provider-এর usage limit বা খরচ প্রযোজ্য হতে পারে। API key এই ওয়েবসাইটে রাখা হয়নি; এটি নিরাপদ Worker-এর মাধ্যমে ব্যবহার হয়।</p>
-</div>
-<div class="coming" id="comingPanel">এই টুলটি এখনো সংযুক্ত করা হয়নি। এটি চালু করতে আলাদা image/video generation API যুক্ত করতে হবে।</div>
+<section class="hero">
+<h1>তোমার AI সহকারী</h1>
+<p>এক জায়গায় অনেক AI টুল। প্রশ্ন করো, লেখালেখি করো এবং নতুন কিছু তৈরি করো।</p>
 </section>
+
+<h3>AI Tools</h3>
+<div class="tools">
+<div class="tool active" onclick="selectTool('chat',this)">💬 AI Chat</div>
+<div class="tool" onclick="selectTool('write',this)">✍️ AI Writing</div>
+<div class="tool" onclick="selectTool('image',this)">🎨 AI Image</div>
+<div class="tool" onclick="selectTool('video',this)">🎬 AI Video</div>
+<div class="tool" onclick="selectTool('drama',this)">🎭 Drama Maker</div>
+<div class="tool" onclick="selectTool('edit',this)">📸 Photo Edit</div>
 </div>
+
+<section class="panel">
+<h3 id="modeTitle">💬 AI Chat</h3>
+<p id="modeHelp">তোমার প্রশ্ন এখানে লেখো।</p>
+<textarea id="prompt" placeholder="এখানে লিখুন..."></textarea>
+<button id="generateBtn" onclick="generate()">✨ Generate</button>
+<div id="result">Palash Ai-তে স্বাগতম!</div>
+</section>
 </main>
-<footer>© 2026 Palash Ai · Built for creativity</footer>
+<footer>© 2026 Palash Ai | Made with AI</footer>
+
 <script>
-const WORKER_URL = "https://palash-ai.palash94howlader.workers.dev/";
-let selectedTool = "chat";
-const tools = {
- chat:{title:"💬 AI Chat",hint:"যেকোনো প্রশ্ন বাংলায় বা ইংরেজিতে লিখে Generate চাপো।",placeholder:"যেমন: বাংলাদেশের সুন্দর জায়গা সম্পর্কে বলো…",prefix:"তুমি Palash Ai, একজন সহায়ক AI সহকারী। ব্যবহারকারীর প্রশ্নের উত্তর দাও।\n\n"},
- writing:{title:"✍️ AI Writing",hint:"গল্প, কবিতা, ফেসবুক পোস্ট, চিঠি বা আর্টিকেল লিখতে বলো।",placeholder:"যেমন: আমার বন্ধুর জন্মদিনের জন্য একটি সুন্দর শুভেচ্ছা লিখে দাও…",prefix:"তুমি Palash Ai Writing Assistant। ব্যবহারকারীর অনুরোধ অনুযায়ী সুন্দর, পরিষ্কার লেখা তৈরি করো।\n\n"}
-};
-const title = document.getElementById("toolTitle");
-const hint = document.getElementById("toolHint");
-const promptBox = document.getElementById("prompt");
-const resultBox = document.getElementById("result");
-const generateBtn = document.getElementById("generateBtn");
-document.querySelectorAll(".tool").forEach(btn=>{
- btn.addEventListener("click",()=>{
-  document.querySelectorAll(".tool").forEach(x=>x.classList.remove("active"));
-  btn.classList.add("active");
-  selectedTool = btn.dataset.tool;
-  const supported = tools[selectedTool];
-  document.getElementById("activePanel").style.display = supported ? "block" : "none";
-  document.getElementById("comingPanel").style.display = supported ? "none" : "block";
-  if(supported){title.textContent=supported.title;hint.textContent=supported.hint;promptBox.placeholder=supported.placeholder;resultBox.textContent="";}
- });
-});
-document.getElementById("clearBtn").addEventListener("click",()=>{promptBox.value="";resultBox.textContent="";});
-generateBtn.addEventListener("click",async()=>{
- const message=promptBox.value.trim();
- if(!message){resultBox.textContent="আগে তোমার প্রশ্ন বা লেখার নির্দেশনা লিখো।";return;}
- generateBtn.disabled=true;generateBtn.textContent="অপেক্ষা করো…";resultBox.textContent="Palash Ai ভাবছে…";
+const WORKER_URL="https://palash-ai.palash94howlader.workers.dev/";
+let mode="chat";
+
+function selectTool(selected,element){
+ mode=selected;
+ document.querySelectorAll(".tool").forEach(t=>t.classList.remove("active"));
+ element.classList.add("active");
+
+ const titles={
+ chat:"💬 AI Chat",
+ write:"✍️ AI Writing",
+ image:"🎨 AI Image",
+ video:"🎬 AI Video",
+ drama:"🎭 Drama Maker",
+ edit:"📸 Photo Edit"
+ };
+ const help={
+ chat:"তোমার প্রশ্ন এখানে লেখো।",
+ write:"কী লিখতে চাও তা বলো।",
+ image:"AI Image সুবিধা শিগগিরই যুক্ত হবে।",
+ video:"AI Video সুবিধা শিগগিরই যুক্ত হবে।",
+ drama:"Drama Maker শিগগিরই যুক্ত হবে।",
+ edit:"Photo Edit সুবিধা শিগগিরই যুক্ত হবে।"
+ };
+ document.getElementById("modeTitle").textContent=titles[mode];
+ document.getElementById("modeHelp").textContent=help[mode];
+ document.getElementById("prompt").placeholder=help[mode];
+ document.getElementById("result").textContent="তোমার নির্দেশনার অপেক্ষায়...";
+}
+
+async function generate(){
+ if(mode!=="chat" && mode!=="write"){
+  document.getElementById("result").textContent="এই সুবিধাটি এখনো তৈরি হচ্ছে। পরে যুক্ত করা হবে।";
+  return;
+ }
+
+ const prompt=document.getElementById("prompt").value.trim();
+ const result=document.getElementById("result");
+ const btn=document.getElementById("generateBtn");
+
+ if(!prompt){
+  result.textContent="আগে কিছু লিখুন।";
+  return;
+ }
+
+ btn.disabled=true;
+ result.textContent="Palash Ai উত্তর তৈরি করছে...";
+
  try{
-  const response=await fetch(WORKER_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:tools[selectedTool].prefix+message})});
-  let data={};try{data=await response.json();}catch(e){throw new Error("সার্ভার থেকে সঠিক উত্তর পাওয়া যায়নি।");}
-  if(!response.ok)throw new Error(data.error||("Request failed ("+response.status+")"));
-  resultBox.textContent=data.reply||"কোনো উত্তর পাওয়া যায়নি।";
- }catch(error){resultBox.textContent="সংযোগে সমস্যা হয়েছে: "+error.message+"\n\nCloudflare Worker, Gemini API key এবং CORS সেটিং পরীক্ষা করতে হবে।";}
- finally{generateBtn.disabled=false;generateBtn.textContent="✦ Generate";}
-});
+  const response=await fetch(WORKER_URL,{
+   method:"POST",
+   headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({message:prompt})
+  });
+
+  const data=await response.json();
+  if(!response.ok) throw new Error(data.error||"AI request failed");
+  result.textContent=data.reply||"কোনো উত্তর পাওয়া যায়নি।";
+ }catch(error){
+  result.textContent="সমস্যা হয়েছে: "+error.message;
+ }finally{
+  btn.disabled=false;
+ }
+}
 </script>
 </body>
 </html>
