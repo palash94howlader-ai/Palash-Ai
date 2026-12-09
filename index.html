@@ -1,63 +1,22 @@
-<!DOCTYPE html>
-<html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Palash Ai.com - Like Google Flow - NEW</title>
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Palash Ai</title>
 <style>
-body{margin:0;font-family:system-ui;background:#07120c;color:#fff;padding:16px}
-header{display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:24px;font-weight:900}.logo span{color:#22ff88}
-.box{background:#12261a;border:1px solid #2a4a35;border-radius:20px;padding:16px;margin-top:16px}
-textarea,input[type=password]{width:100%;background:#0a1a10;color:#fff;border:1px solid #2a4a35;border-radius:12px;padding:12px;font-size:15px;box-sizing:border-box}
-button{cursor:pointer;border:0;border-radius:12px;padding:12px 16px;font-weight:700}
-.green{background:#22ff88;color:#000}.white{background:#fff;color:#000}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.chip{background:#1e3a2a;padding:9px 13px;border-radius:20px;font-size:13px;cursor:pointer}
-.chip.active{background:#22ff88;color:#000}
-img,video{max-width:100%;border-radius:12px;margin-top:10px}
-.note{background:#2a2a00;padding:10px;border-radius:10px;margin-top:10px;font-size:13px}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#153d70,#071329 55%,#030814);color:#f5f9ff;font-family:system-ui,"Noto Sans Bengali",sans-serif}header{padding:20px 6%;display:flex;justify-content:space-between;border-bottom:1px solid #244568;background:#071329dd;position:sticky;top:0}.logo{font-size:30px;font-weight:900;font-style:italic;text-shadow:0 0 16px #168cff}.logo span{color:#70eaff}nav a{color:#d4eaff;margin-left:20px;text-decoration:none}main{max-width:1050px;margin:auto;padding:45px 20px}.hero{text-align:center;padding:35px 0}.tag{color:#8eeaff;border:1px solid #28649b;border-radius:25px;padding:7px 15px}h1{font-size:clamp(36px,6vw,60px);line-height:1.15}.shine{background:linear-gradient(90deg,white,#7ceaff,#379cff);color:transparent;background-clip:text}.lead{color:#b4c8e0;max-width:650px;margin:auto;line-height:1.7}.search,.panel{background:#0c1b33;border:1px solid #23466c;border-radius:18px;padding:16px;margin:25px auto}.search{display:flex;max-width:680px;gap:10px}input,textarea,select{background:#071326;color:white;border:1px solid #315477;border-radius:10px;padding:13px;font:inherit;width:100%}button{background:linear-gradient(100deg,#168cff,#22c5e8);border:0;border-radius:10px;color:white;font-weight:bold;padding:13px 20px;cursor:pointer}.head{margin:35px 0 15px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tool{background:linear-gradient(145deg,#102544,#09152a);border:1px solid #1c3c65;border-radius:17px;padding:20px;min-height:145px}.tool b{font-size:18px}.tool p,.panel p{color:#afc4df;line-height:1.6}.ico{font-size:28px}.controls{display:flex;gap:10px;margin-top:12px}.notice{font-size:13px;color:#c6d9ed;line-height:1.7;border-left:3px solid #36baff;padding:14px;background:#0a1c35;margin-top:20px}footer{text-align:center;color:#829bb9;padding:25px;border-top:1px solid #1c3c65}@media(max-width:650px){nav{display:none}.grid{grid-template-columns:repeat(2,1fr)}.search,.controls{flex-direction:column}}@media(max-width:430px){.grid{grid-template-columns:1fr}}
 </style></head><body>
-<header><div class="logo">Palash <span>Ai.com</span> <span style="font-size:12px;background:#22ff88;color:#000;padding:3px 8px;border-radius:10px">NEW</span></div><div>Tools</div></header>
-<h1 style="text-align:center">What do you want to create?<br><span style="font-size:16px;font-weight:400">কি বানাতে চাও? - নতুন করে বানানো</span></h1>
+<header><div class="logo">Palash <span>Ai</span></div><nav><a href="#tools">AI Tools</a><a href="#generate">Generate</a></nav></header>
+<main><section class="hero"><span class="tag">✦ তোমার AI সৃষ্টির নতুন ঠিকানা</span><h1>তোমার আইডিয়া,<br><span class="shine">AI দিয়ে বাস্তব করো</span></h1><p class="lead">লেখা, ছবি, ভিডিও, নাটক ও আরও অনেক AI কাজের জন্য এক জায়গা—Palash Ai।</p><div class="search"><input id="quick" placeholder="তুমি কী তৈরি করতে চাও?"><button onclick="go()">শুরু করো</button></div></section>
+<section id="tools"><h2 class="head">Explore AI Tools</h2><div class="grid">
+<div class="tool"><div class="ico">💬</div><b>AI Chat</b><p>প্রশ্ন করো, উত্তর ও আইডিয়া পাও।</p></div>
+<div class="tool"><div class="ico">✍️</div><b>AI Writing</b><p>গল্প, স্ক্রিপ্ট, পোস্ট ও লেখা তৈরি।</p></div>
+<div class="tool"><div class="ico">🖼️</div><b>AI Image Generate</b><p>লেখা থেকে নতুন ছবি তৈরির টুল।</p></div>
+<div class="tool"><div class="ico">🎬</div><b>AI Video Generate</b><p>প্রম্পট থেকে ভিডিও তৈরির সুবিধা।</p></div>
+<div class="tool"><div class="ico">🎭</div><b>AI Drama Maker</b><p>গল্প, চরিত্র, দৃশ্য ও সংলাপ সাজাও।</p></div>
+<div class="tool"><div class="ico">✨</div><b>AI Photo Edit</b><p>ছবি সম্পাদনার AI টুল।</p></div></div></section>
+<section id="generate" class="panel"><h2>✦ AI Generate</h2><p>কী তৈরি করতে চাও লিখে শুরু করো।</p><textarea id="prompt" rows="4" placeholder="যেমন: গ্রামের পটভূমিতে ১ মিনিটের বাংলা নাটকের গল্প লিখো..."></textarea><div class="controls"><select id="kind"><option>AI Chat / লেখা</option><option>AI ছবি</option><option>AI ভিডিও</option><option>AI নাটক</option><option>AI Photo Edit</option></select><button onclick="demo()">Generate</button></div><p id="result"></p></section>
+<div class="notice"><b>গুরুত্বপূর্ণ:</b> এটি প্রথম ওয়েব ডিজাইন, এখনো আসল AI ফলাফল তৈরি করে না। বাস্তব AI চালু করতে নিরাপদ সার্ভার ও API যুক্ত করতে হবে। API Key কখনো HTML ফাইলে বা পাবলিক GitHub-এ রাখবে না। ভিডিও জেনারেশনে আলাদা API ও খরচ/ব্যবহারসীমা থাকতে পারে।</div></main><footer>© 2026 Palash Ai · Built for creators</footer>
+<script>function go(){document.getElementById('prompt').value=document.getElementById('quick').value;document.getElementById('generate').scrollIntoView({behavior:'smooth'})}function demo(){let p=document.getElementById('prompt').value.trim();document.getElementById('result').textContent=p?'ডেমো: API সংযোগের পর এখানে আসল ফলাফল দেখাবে।':'আগে কী তৈরি করতে চাও লিখো।'}</script></body></html>
+Sent
+Compose
+Write a message
 
-<div class="box">
-<p>🌍 ভাষা / Language: <select id="lang" style="padding:8px;border-radius:8px"><option>বাংলা - Bengali</option><option>हिन्दी - Hindi</option><option>English</option></select></p>
-<div class="chips">
-<div class="chip active" onclick="setMode(this,'Text to Video')">📝 Text to Video</div>
-<div class="chip" onclick="setMode(this,'Frames to Video')">🖼️ Frames to Video</div>
-<div class="chip" onclick="setMode(this,'Natok Video')">🎭 Natok Video</div>
-<div class="chip" onclick="setMode(this,'Song')">🎵 Song</div>
-<div class="chip" onclick="setMode(this,'Dance')">💃 Dance</div>
-<div class="chip" onclick="setMode(this,'Name')">✨ Name Generator</div>
-</div>
-<p style="margin-top:14px">📸 ছবি দাও - Choose Photo:</p>
-<input type="file" id="photo" accept="image/*" onchange="showPhoto(event)">
-<div id="preview"></div>
-<p>✍️ Prompt / ডায়ালগ লিখো:</p>
-<textarea id="prompt">Person 1: "আমার ছেলের পাশে দাঁড়ানোর যোগ্যতা তোমার নেই"
-Person 2: "যোগ্যতা কি শুধু টাকার অংকে মাপা হয়"</textarea>
-<p>Style: <select><option>Cinematic</option><option>Realistic</option><option>Anime</option></select> &nbsp; Emotion: <select><option>Happy</option><option>Emotional</option><option>Angry</option><option>Love</option></select></p>
-<button class="green" style="width:100%;font-size:18px" onclick="generate()">✨ Generate Video</button>
-<div id="result"></div>
-<div class="note">✅ নতুন ভার্সন - ছবি আপলোড, ডায়ালগ, গান, নাচ, নাটক সব আছে। আসল ভিডিওর জন্য নিচে API Key বসাও।</div>
-</div>
 
-<div class="box" id="settings"><h3>⚙️ Settings - API Key</h3>
-<p>Google AI Studio থেকে নেওয়া Key এখানে বসাও:</p>
-<input id="apikey" type="password" placeholder="AIza... Key এখানে Paste করো">
-<button class="green" onclick="saveKey()" style="margin-top:10px;width:100%">Save API Key</button>
-<p id="keymsg"></p></div>
-
-<div class="box"><h3>🎬 Example: 10 Sec Film Song & Dance - Copy & Use</h3>
-<p>10.100 sec, 1280x720, 30fps, 3 Shots, No Logo / No Watermark, Female Singing 00:00-00:05, Man silent.</p>
-<button class="white" onclick="useExample()">Use This Prompt</button></div>
-
-<div class="box"><h3>💰 Price - প্রাইস</h3>
-<p>🆓 Free - 1টা ভিডিও<br>💵 50 টাকা - 1টা ভিডিও<br>💵 300 টাকা - 10টা ভিডিও<br>পেমেন্ট: বিকাশ / নগদ / রকেট</p></div>
-
-<script>
-let mode='Text to Video';
-function setMode(el,m){document.querySelectorAll('.chip').forEach(c=>c.classList.remove('active'));el.classList.add('active');mode=m;document.getElementById('prompt').value='['+m+'] '+document.getElementById('prompt').value;}
-function showPhoto(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=function(){document.getElementById('preview').innerHTML='<p>✅ ছবি উঠে গেছে: '+f.name+'</p><img src="'+r.result+'">'};r.readAsDataURL(f);}
-function generate(){let p=document.getElementById('prompt').value;let key=localStorage.getItem('palash_api_key');let msg=key?'✅ API Key আছে - আসল ভিডিও বানানোর চেষ্টা হচ্ছে...':'⚠️ API Key নাই - Demo ভিডিও দেখাচ্ছি। আসল ভিডিওর জন্য নিচে Key বসাও।';document.getElementById('result').innerHTML='<p>🎬 Generating... '+mode+'</p><p>'+msg+'</p><video controls autoplay muted loop src="https://www.w3schools.com/html/mov_bbb.mp4"></video><p>✅ ভিডিও রেডি (Demo) - Prompt: '+p.substring(0,80)+'</p>';}
-function saveKey(){let k=document.getElementById('apikey').value;if(!k){document.getElementById('keymsg').innerText='❌ Key লিখো নাই!';return;}localStorage.setItem('palash_api_key',k);document.getElementById('keymsg').innerText='✅ API Key Save হয়ে গেছে! এখন Generate চাপ দাও।';}
-function useExample(){document.getElementById('prompt').value='10 sec film song and dance video, 1280x720, 30fps, 3 shots, woman sings continuously 00:00-00:05, man silent, woman dances energetically, no logo, no watermark';alert('Example Prompt বসে গেছে! এখন Generate চাপ দাও');}
-</script></body></html>
