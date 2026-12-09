@@ -1,22 +1,78 @@
-<!doctype html>
-<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Palash Ai</title>
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Palash Ai</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#153d70,#071329 55%,#030814);color:#f5f9ff;font-family:system-ui,"Noto Sans Bengali",sans-serif}header{padding:20px 6%;display:flex;justify-content:space-between;border-bottom:1px solid #244568;background:#071329dd;position:sticky;top:0}.logo{font-size:30px;font-weight:900;font-style:italic;text-shadow:0 0 16px #168cff}.logo span{color:#70eaff}nav a{color:#d4eaff;margin-left:20px;text-decoration:none}main{max-width:1050px;margin:auto;padding:45px 20px}.hero{text-align:center;padding:35px 0}.tag{color:#8eeaff;border:1px solid #28649b;border-radius:25px;padding:7px 15px}h1{font-size:clamp(36px,6vw,60px);line-height:1.15}.shine{background:linear-gradient(90deg,white,#7ceaff,#379cff);color:transparent;background-clip:text}.lead{color:#b4c8e0;max-width:650px;margin:auto;line-height:1.7}.search,.panel{background:#0c1b33;border:1px solid #23466c;border-radius:18px;padding:16px;margin:25px auto}.search{display:flex;max-width:680px;gap:10px}input,textarea,select{background:#071326;color:white;border:1px solid #315477;border-radius:10px;padding:13px;font:inherit;width:100%}button{background:linear-gradient(100deg,#168cff,#22c5e8);border:0;border-radius:10px;color:white;font-weight:bold;padding:13px 20px;cursor:pointer}.head{margin:35px 0 15px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tool{background:linear-gradient(145deg,#102544,#09152a);border:1px solid #1c3c65;border-radius:17px;padding:20px;min-height:145px}.tool b{font-size:18px}.tool p,.panel p{color:#afc4df;line-height:1.6}.ico{font-size:28px}.controls{display:flex;gap:10px;margin-top:12px}.notice{font-size:13px;color:#c6d9ed;line-height:1.7;border-left:3px solid #36baff;padding:14px;background:#0a1c35;margin-top:20px}footer{text-align:center;color:#829bb9;padding:25px;border-top:1px solid #1c3c65}@media(max-width:650px){nav{display:none}.grid{grid-template-columns:repeat(2,1fr)}.search,.controls{flex-direction:column}}@media(max-width:430px){.grid{grid-template-columns:1fr}}
-</style></head><body>
-<header><div class="logo">Palash <span>Ai</span></div><nav><a href="#tools">AI Tools</a><a href="#generate">Generate</a></nav></header>
-<main><section class="hero"><span class="tag">✦ তোমার AI সৃষ্টির নতুন ঠিকানা</span><h1>তোমার আইডিয়া,<br><span class="shine">AI দিয়ে বাস্তব করো</span></h1><p class="lead">লেখা, ছবি, ভিডিও, নাটক ও আরও অনেক AI কাজের জন্য এক জায়গা—Palash Ai।</p><div class="search"><input id="quick" placeholder="তুমি কী তৈরি করতে চাও?"><button onclick="go()">শুরু করো</button></div></section>
-<section id="tools"><h2 class="head">Explore AI Tools</h2><div class="grid">
-<div class="tool"><div class="ico">💬</div><b>AI Chat</b><p>প্রশ্ন করো, উত্তর ও আইডিয়া পাও।</p></div>
-<div class="tool"><div class="ico">✍️</div><b>AI Writing</b><p>গল্প, স্ক্রিপ্ট, পোস্ট ও লেখা তৈরি।</p></div>
-<div class="tool"><div class="ico">🖼️</div><b>AI Image Generate</b><p>লেখা থেকে নতুন ছবি তৈরির টুল।</p></div>
-<div class="tool"><div class="ico">🎬</div><b>AI Video Generate</b><p>প্রম্পট থেকে ভিডিও তৈরির সুবিধা।</p></div>
-<div class="tool"><div class="ico">🎭</div><b>AI Drama Maker</b><p>গল্প, চরিত্র, দৃশ্য ও সংলাপ সাজাও।</p></div>
-<div class="tool"><div class="ico">✨</div><b>AI Photo Edit</b><p>ছবি সম্পাদনার AI টুল।</p></div></div></section>
-<section id="generate" class="panel"><h2>✦ AI Generate</h2><p>কী তৈরি করতে চাও লিখে শুরু করো।</p><textarea id="prompt" rows="4" placeholder="যেমন: গ্রামের পটভূমিতে ১ মিনিটের বাংলা নাটকের গল্প লিখো..."></textarea><div class="controls"><select id="kind"><option>AI Chat / লেখা</option><option>AI ছবি</option><option>AI ভিডিও</option><option>AI নাটক</option><option>AI Photo Edit</option></select><button onclick="demo()">Generate</button></div><p id="result"></p></section>
-<div class="notice"><b>গুরুত্বপূর্ণ:</b> এটি প্রথম ওয়েব ডিজাইন, এখনো আসল AI ফলাফল তৈরি করে না। বাস্তব AI চালু করতে নিরাপদ সার্ভার ও API যুক্ত করতে হবে। API Key কখনো HTML ফাইলে বা পাবলিক GitHub-এ রাখবে না। ভিডিও জেনারেশনে আলাদা API ও খরচ/ব্যবহারসীমা থাকতে পারে।</div></main><footer>© 2026 Palash Ai · Built for creators</footer>
-<script>function go(){document.getElementById('prompt').value=document.getElementById('quick').value;document.getElementById('generate').scrollIntoView({behavior:'smooth'})}function demo(){let p=document.getElementById('prompt').value.trim();document.getElementById('result').textContent=p?'ডেমো: API সংযোগের পর এখানে আসল ফলাফল দেখাবে।':'আগে কী তৈরি করতে চাও লিখো।'}</script></body></html>
-Sent
-Compose
-Write a message
+*{box-sizing:border-box}
+body{margin:0;background:#070d1b;color:white;font-family:Arial,sans-serif}
+header{padding:25px 18px;text-align:center;background:linear-gradient(135deg,#101d3d,#07101f)}
+.logo{font-size:36px;font-weight:900;color:#fff;text-shadow:0 0 18px #168cff}
+.logo span{color:#168cff}
+header p{color:#a9bad5}
+main{max-width:950px;margin:auto;padding:22px}
+h2{font-size:23px}
+.welcome{padding:22px;border:1px solid #174c88;border-radius:18px;background:linear-gradient(130deg,#10264b,#0a1428);margin-bottom:25px}
+.tools{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.tool{padding:20px 12px;background:#101b30;border:1px solid #203957;border-radius:15px;text-align:center}
+.tool .emoji{font-size:30px}
+.tool h3{margin:12px 0 6px}
+.tool p{font-size:12px;color:#a8b8d0}
+button{background:#087cff;color:white;border:0;border-radius:10px;padding:11px 18px;font-weight:bold;cursor:pointer}
+.tool button{width:100%}
+.panel{margin-top:25px;padding:20px;background:#101b30;border:1px solid #203957;border-radius:15px}
+textarea{width:100%;height:110px;background:#07101f;color:white;border:1px solid #29415f;border-radius:10px;padding:12px;font-size:15px}
+#result{white-space:pre-wrap;color:#9ecbff;margin-top:15px}
+footer{text-align:center;padding:25px;color:#8292aa;font-size:13px}
+@media(min-width:650px){.tools{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">Palash <span>Ai</span></div>
+ <p>তোমার নিজের AI জগৎ</p>
+</header>
+<main>
+ <section class="welcome">
+  <h2>স্বাগতম Palash Ai-তে! ✨</h2>
+  <p>এক জায়গায় তোমার প্রয়োজনীয় AI টুলস।</p>
+  <button onclick="document.getElementById('workspace').scrollIntoView({behavior:'smooth'})">শুরু করো</button>
+ </section>
 
+ <h2>🚀 AI Tools</h2>
+ <section class="tools">
+  <div class="tool"><div class="emoji">💬</div><h3>AI Chat</h3><p>AI-এর সাথে কথা বলো</p><button onclick="choose('AI Chat')">খোলো</button></div>
+  <div class="tool"><div class="emoji">✍️</div><h3>AI Writing</h3><p>লেখা তৈরি করো</p><button onclick="choose('AI Writing')">খোলো</button></div>
+  <div class="tool"><div class="emoji">🎨</div><h3>AI Image</h3><p>ছবি তৈরি করো</p><button onclick="choose('AI Image')">খোলো</button></div>
+  <div class="tool"><div class="emoji">🎬</div><h3>AI Video</h3><p>ভিডিও তৈরি করো</p><button onclick="choose('AI Video')">খোলো</button></div>
+  <div class="tool"><div class="emoji">🎭</div><h3>AI Drama</h3><p>নাটক ও গল্প তৈরি</p><button onclick="choose('AI Drama')">খোলো</button></div>
+  <div class="tool"><div class="emoji">📸</div><h3>Photo Edit</h3><p>ছবি এডিট করো</p><button onclick="choose('Photo Edit')">খোলো</button></div>
+ </section>
 
+ <section class="panel" id="workspace">
+  <h2 id="toolTitle">✨ তোমার AI Workspace</h2>
+  <p>তুমি কী তৈরি করতে চাও, লিখে দাও:</p>
+  <textarea id="prompt" placeholder="এখানে তোমার নির্দেশনা লেখো..."></textarea>
+  <br><br>
+  <button onclick="generate()">তৈরি করো</button>
+  <div id="result"></div>
+ </section>
+</main>
+<footer>© 2026 Palash Ai · Made with ❤️</footer>
+<script>
+let selectedTool="AI Chat";
+function choose(name){
+ selectedTool=name;
+ document.getElementById("toolTitle").textContent="✨ "+name;
+ document.getElementById("workspace").scrollIntoView({behavior:"smooth"});
+}
+function generate(){
+ const prompt=document.getElementById("prompt").value.trim();
+ if(!prompt){alert("আগে কিছু লিখুন");return;}
+ document.getElementById("result").textContent=
+ "তোমার অনুরোধ: "+selectedTool+"\n\nএটি এখন ডেমো সংস্করণ। আসল AI চালু করতে নিরাপদ Backend ও API সংযোগ করতে হবে।";
+}
+</script>
+</body>
+</html>
