@@ -1,177 +1,169 @@
 <!DOCTYPE html>
 <html lang="bn">
-<head><style>
-@font-face {
-  font-family: "Optimistic";
-  font-style: normal;
-  font-weight: 400 600;
-  font-display: swap;
-  src: url("/fonts/OptimisticAI_VF_Optimized.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Optimistic Mono";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("/fonts/OptimisticMono_W_TextRegular.woff2") format("woff2");
-}
-:where(html) {
-  font-family: "Optimistic", system-ui, sans-serif;
-}
-:where(code, pre, kbd, samp) {
-  font-family: "Optimistic Mono", ui-monospace, monospace;
-}
-</style>
-<meta name="google-site-verification" content="vaMZKiY_VLL6T0NGdcalcLzrbyi8ey3PTVpNHt1UwtY" />
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Palash Ai - Video Generator | AI Video, Image, Song Banano</title>
-<meta name="description" content="Palash Ai - Video Generator. Tomar idea likho, Palash Ai video, chobi, gan baniye dibe. Free AI Video Generator Bangladesh." />
-<meta name="keywords" content="Palash Ai, AI Video Generator, AI Song, AI Dance">
-<meta name="author" content="Palash Ai">
-<meta name="robots" content="index, follow">
-<meta property="og:title" content="Palash Ai">
-<meta property="og:description" content="তোমার আইডিয়া লিখো, Palash Ai ভিডিও বানিয়ে দিবে।">
-<meta property="og:type" content="website">
-<style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,Arial}
-body{background:#0b0f2a;color:#fff;min-height:100vh}
-.bg{position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 20% 20%,#3b2cff 0%,transparent 40%),radial-gradient(circle at 80% 80%,#ff2ea6 0%,transparent 40%),linear-gradient(160deg,#0b0f2a,#1a0b3d)}
-.orb{position:absolute;border-radius:50%;opacity:.7;animation:float 6s ease-in-out infinite}
-.orb1{width:120px;height:120px;background:#6a5cff;top:10%;left:5%}
-.orb2{width:80px;height:80px;background:#ff2ea6;top:60%;right:8%;animation-delay:1s}
-.orb3{width:60px;height:60px;background:#00e5ff;bottom:15%;left:40%;animation-delay:2s}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-25px)}}
-.wrap{max-width:560px;margin:0 auto;padding:16px}
-.top{display:flex;justify-content:space-between;align-items:center;padding:10px 0}
-.logo{font-size:28px;font-weight:900}
-.btn{background:linear-gradient(90deg,#6a5cff,#ff2ea6);color:#fff;border:0;padding:10px 16px;border-radius:999px;font-weight:700;cursor:pointer}
-.card{background:rgba(255,255,255,.96);color:#111;border-radius:20px;padding:16px;margin-top:14px;box-shadow:0 20px 40px rgba(0,0,0,.3)}
-input,textarea,select{width:100%;padding:12px;border:1px solid #ddd;border-radius:12px;margin:8px 0;font-size:15px}
-textarea{min-height:90px}
-.pills{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
-.pill{border:1px solid #ddd;padding:7px 12px;border-radius:999px;cursor:pointer;background:#fff;font-size:13px}
-.pill.active{background:#111;color:#fff}
-#result{white-space:pre-wrap;background:#f6f6ff;border-radius:12px;padding:12px;margin-top:10px;min-height:60px;color:#222;font-size:14px;line-height:1.6}
-.small{font-size:12px;opacity:.7;text-align:center;margin-top:10px}
-.hidden{display:none}
-footer{text-align:center;font-size:12px;opacity:.8;margin:16px 0}
-</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Palash Ai","url":"https://palash-ai.pages.dev/","description":"Palash Ai - AI Video, Image, Song, Dance Generator."}</script>
-<link rel="canonical" href="https://palash94howlader-ai.github.io/Palash-Ai/" />
-<meta name="keywords" content="Palash Ai, Palash Ai Video Generator, AI Video Generator, Palash Ai BD" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Palash Ai - Original Free AI Video Generator</title>
+  <style>
+    * { box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body {
+      margin: 0; background: #070b14; color: #f8fafc;
+      display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 16px;
+    }
+    .card {
+      width: 100%; max-width: 720px; background: #111827;
+      border: 1px solid #1f2937; border-radius: 18px; padding: 28px;
+      box-shadow: 0 25px 50px -12px rgba(0,0,0,0.7);
+    }
+    .badge {
+      display: inline-block; background: rgba(56, 189, 248, 0.15); color: #38bdf8;
+      padding: 4px 12px; border-radius: 99px; font-size: 12px; font-weight: 600; margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; background: linear-gradient(to right, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    p.desc { margin: 0 0 22px; color: #9ca3af; font-size: 14px; }
+    label { display: block; margin-bottom: 8px; font-size: 14px; font-weight: 600; color: #e5e7eb; }
+    textarea {
+      width: 100%; height: 110px; padding: 14px; border-radius: 12px;
+      border: 1px solid #374151; background: #030712; color: #fff;
+      font-size: 15px; outline: none; transition: border 0.2s;
+    }
+    textarea:focus { border-color: #38bdf8; }
+    .row { display: flex; gap: 12px; margin-top: 14px; flex-wrap: wrap; }
+    select, button {
+      padding: 13px 18px; border-radius: 12px; border: 1px solid #374151;
+      background: #1f2937; color: #fff; font-size: 14px; cursor: pointer;
+    }
+    button.gen-btn {
+      flex: 1; background: linear-gradient(135deg, #0ea5e9, #6366f1);
+      border: none; font-weight: 700; font-size: 16px;
+    }
+    button.gen-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .loader-box {
+      display: none; margin-top: 20px; padding: 16px; border-radius: 12px;
+      background: rgba(251, 191, 36, 0.1); border: 1px solid rgba(251, 191, 36, 0.3);
+      text-align: center; color: #fbbf24; font-size: 14px;
+    }
+    .error-box {
+      display: none; margin-top: 16px; padding: 14px; border-radius: 12px;
+      background: rgba(239, 68, 68, 0.15); border: 1px solid rgba(239, 68, 68, 0.4);
+      color: #fca5a5; font-size: 14px; text-align: center;
+    }
+    .result-box { margin-top: 22px; display: none; text-align: center; }
+    video { width: 100%; border-radius: 14px; border: 1px solid #374151; background: #000; }
+    .dl-btn {
+      display: inline-block; margin-top: 14px; padding: 12px 24px;
+      background: #10b981; color: #fff; text-decoration: none;
+      border-radius: 10px; font-weight: 700; font-size: 15px;
+    }
+  </style>
 </head>
 <body>
-<div class="bg"><div class="orb orb1"></div><div class="orb orb2"></div><div class="orb orb3"></div></div>
-<div class="wrap">
-<header class="top"><div class="logo">Palash Ai</div><button class="btn" onclick="logout()" id="logoutBtn" style="display:none">Logout</button></header>
-<p style="text-align:center;opacity:.9">তোমার আইডিয়া লিখো, Palash Ai বানিয়ে দিবে</p>
+  <div class="card">
+    <span class="badge">100% Free & Original AI</span>
+    <h1>Palash Ai Video Generator</h1>
+    <p class="desc">যেকোনো দৃশ্য ইংরেজিতে লিখে নিচে ক্লিক করুন এবং অরিজিনাল AI ভিডিও ডাউনলোড করুন</p>
 
-<div id="loginBox" class="card">
-<h2>Login</h2>
-<input id="email" placeholder="Email">
-<input id="pass" type="hidden" value="1234" placeholder="Password">
-<button class="btn" style="width:100%" onclick="doLogin()">Login</button>
-<p style="text-align:center;margin-top:12px"><a href="#" onclick="showAdminLogin();return false">Admin Login</a></p>
-<div id="adminLogin" class="hidden">
-<input id="adminCode" placeholder="Admin Code লিখো">
-<button class="btn" style="width:100%" onclick="adminLogin()">Admin এ ঢুকো</button>
-<p style="font-size:12px;color:#888">Demo Admin Code: 2026</p>
-</div>
-</div>
+    <label for="prompt">ভিডিওর বর্ণনা লিখুন (English Prompt):</label>
+    <textarea id="prompt" placeholder="Example: A majestic lion walking in a snowy forest during golden hour, cinematic 4k, ultra detailed..."></textarea>
 
-<div id="mainBox" class="hidden">
-<div class="card">
-<div class="pills"><button class="pill active" onclick="setType('video',this)">🎬 Video</button><button class="pill" onclick="setType('image',this)">🖼️ Image</button><button class="pill" onclick="setType('song',this)">🎵 Song</button><button class="pill" onclick="setType('dance',this)">💃 Dance</button></div>
-<select id="lang"><option value="বাংলা">বাংলা</option><option value="Hindi">Hindi</option><option value="English">English</option></select>
-<textarea id="prompt" placeholder="এখানে লিখো... যেমন: একটা সুন্দর গ্রামের গল্প"></textarea>
-<button class="btn" style="width:100%;padding:14px;font-size:16px" onclick="generate()">✨ Generate</button>
-<div id="result">এখানে রেজাল্ট আসবে...</div>
-<p class="small">Free Preview • HD জন্য Paid</p>
-</div>
-<div class="card" id="adminBox" style="display:none;background:#fffbe6">
-<h3>Admin Dashboard</h3>
-<p>Total Users: <b>12</b> | Total Videos: <b>48</b> | Earnings: <b>৳ 1,250</b></p>
-<p style="margin-top:8px">Payment: Rahim - ৳100 bKash - <button onclick="alert('Approve হইছে')">Approve</button> <button onclick="alert('Reject হইছে')">Reject</button></p>
-</div>
-</div>
+    <div class="row">
+      <select id="style">
+        <option value="cinematic lighting, 4k resolution, photorealistic">Style: Realistic 4K</option>
+        <option value="anime masterpiece, vibrant colors, studio ghibli style">Style: Anime</option>
+        <option value="3d pixar animation style, cute, high detail">Style: 3D Animation</option>
+        <option value="cyberpunk neon city, futuristic, dark atmosphere">Style: Cyberpunk</option>
+      </select>
+      <button class="gen-btn" id="genBtn" onclick="startGeneration()">Generate Original Video</button>
+    </div>
 
-<section class="card" style="font-size:13px;line-height:1.6">
-<h2 style="font-size:16px;margin-bottom:6px">Palash Ai কি?</h2>
-<p>Palash Ai দিয়ে তুমি বাংলা, Hindi, English - ৩ ভাষায় AI Video, AI Image, AI Song, AI Dance বানাতে পারবা। শুধু তোমার আইডিয়া লিখো, Palash Ai বাকিটা বানিয়ে দিবে।</p>
-</section>
-<footer>© 2026 Palash Ai</footer>
-</div>
-<script>
-const WORKER_URL = "https://palash-ai.palash94howlader.workers.dev";
-let curType="video";
-function setType(t,el){curType=t;document.querySelectorAll('.pill').forEach(p=>p.classList.remove('active'));el.classList.add('active');}
-function doLogin(){let e=document.getElementById('email').value.trim();if(!e){alert('Email / মোবাইল লিখো');return;}localStorage.setItem('palash_user',e);showMain();}
-function showMain(){document.getElementById('loginBox').style.display='none';document.getElementById('mainBox').classList.remove('hidden');document.getElementById('logoutBtn').style.display='block';}
-function logout(){localStorage.removeItem('palash_user');location.reload();}
-function showAdminLogin(){document.getElementById('adminLogin').classList.remove('hidden');}
-function adminLogin(){let c=document.getElementById('adminCode').value.trim();if(c==="2026"){showMain();document.getElementById('adminBox').style.display='block';alert('Admin এ ঢুকছো');}else alert('ভুল কোড! Code: 2026');}
-if(localStorage.getItem('palash_user')) showMain();
-async function generate(){
-  let p=document.getElementById('prompt').value.trim();
-  let lang=document.getElementById('lang') ? document.getElementById('lang').value : 'বাংলা';
-  if(!p){alert('প্রথমে কিছু লিখো');return;}
-  let box=document.getElementById('result');
-  box.innerText="বানাইতেছি... একটু অপেক্ষা করো...";
-  let seed = Date.now();
-  // IMAGE - Worker লাগবে না, সরাসরি আসল ছবি
-  if(curType==="image"){
-    let url="https://image.pollinations.ai/prompt/"+encodeURIComponent(p+" , "+lang+" style, high quality, beautiful")+"?width=1024&height=1024&seed="+seed;
-    box.innerHTML='<p>✅ আসল ছবি বানানো হইছে:</p><img src="'+url+'" style="width:100%;border-radius:12px;margin-top:8px" alt="Palash Ai Image"><p style="margin-top:8px"><a href="'+url+'" target="_blank">ছবিটা খুলো / ডাউনলোড করো</a></p><p style="margin-top:8px">প্রম্পট: '+p+'</p>';
-    return;
-  }
-  // VIDEO / DANCE - Worker লাগবে না, প্রিভিউ ছবি + গল্প
-  if(curType==="video"||curType==="dance"){
-    let url="https://image.pollinations.ai/prompt/"+encodeURIComponent(p+" cinematic video frame, beautiful, high quality")+"?width=1024&height=576&seed="+seed;
-    box.innerHTML='<p>✅ ভিডিওর প্রিভিউ বানানো হইছে:</p><img src="'+url+'" style="width:100%;border-radius:12px;margin-top:8px"><p style="margin-top:8px">প্রম্পট: '+p+'</p><p style="margin-top:8px">💡 আসল ভিডিওর জন্য পরে Veo/Kling Paid API লাগবে। এখন প্রিভিউ দিয়ে কাজ চালাও।</p>';
-    // লেখাটা চেষ্টা করো, না হইলে নিজে বানাও - Failed to fetch দেখাবো না
-    try{
-      let res=await fetch(WORKER_URL+"/api/generate",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({prompt:"Type: "+curType+", Language: "+lang+", Prompt: "+p})});
-      let data=await res.json();
-      if(data.text) box.innerHTML+='<p style="margin-top:10px;white-space:pre-wrap">'+data.text+'</p>';
-    }catch(e){
-      box.innerHTML+='<p style="margin-top:10px;white-space:pre-wrap">গল্প: '+p+' - এই নিয়ে একটা সুন্দর ভিডিওর গল্প বানাও।</p>';
+    <div class="loader-box" id="loaderBox">
+      ⏳ <span id="timerText">অরিজিনাল ভিডিও তৈরি হচ্ছে... (০ সেকেন্ড)</span><br/>
+      <small style="color:#9ca3af;">প্রথমবার সার্ভার চালু হতে ৩০-৬০ সেকেন্ড সময় লাগতে পারে, পেজ রিফ্রেশ করবেন না।</small>
+    </div>
+
+    <div class="error-box" id="errorBox"></div>
+
+    <div class="result-box" id="resultBox">
+      <video id="videoPlayer" controls autoplay loop playsinline></video>
+      <br />
+      <a id="downloadBtn" class="dl-btn" download="palash-ai-original.mp4">⬇ Download MP4 Video</a>
+    </div>
+  </div>
+
+  <script>
+    // নিচে তোমার নতুন Cloudflare Worker লিংকটি বসাও
+    const WORKER_URL = "YOUR_WORKER_URL_HERE";
+
+    let timerInterval;
+
+    async function startGeneration() {
+      const promptText = document.getElementById("prompt").value.trim();
+      const styleText = document.getElementById("style").value;
+      const genBtn = document.getElementById("genBtn");
+      const loaderBox = document.getElementById("loaderBox");
+      const timerText = document.getElementById("timerText");
+      const errorBox = document.getElementById("errorBox");
+      const resultBox = document.getElementById("resultBox");
+      const videoPlayer = document.getElementById("videoPlayer");
+      const downloadBtn = document.getElementById("downloadBtn");
+
+      if (!promptText) {
+        alert("দয়া করে ইংরেজিতে ভিডিওর বর্ণনা লিখুন!");
+        return;
+      }
+
+      if (WORKER_URL === "YOUR_WORKER_URL_HERE") {
+        alert("কোডের ভেতরে WORKER_URL সেট করা হয়নি!");
+        return;
+      }
+
+      genBtn.disabled = true;
+      errorBox.style.display = "none";
+      resultBox.style.display = "none";
+      loaderBox.style.display = "block";
+
+      let seconds = 0;
+      timerText.innerText = অরিজিনাল ভিডিও তৈরি হচ্ছে... (${seconds} সেকেন্ড);
+      timerInterval = setInterval(() => {
+        seconds++;
+        timerText.innerText = অরিজিনাল ভিডিও তৈরি হচ্ছে... (${seconds} সেকেন্ড);
+      }, 1000);
+
+      try {
+        const res = await fetch(WORKER_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ prompt: ${promptText}, ${styleText} }),
+        });
+
+        if (!res.ok) {
+          let errMsg = "ভিডিও তৈরি করা সম্ভব হয়নি।";
+          try {
+            const errData = await res.json();
+            errMsg = errData.error || errMsg;
+          } catch (e) {}
+          throw new Error(errMsg);
+        }
+
+        const videoBlob = await res.blob();
+        if (videoBlob.size < 1000) {
+          throw new Error("সার্ভার থেকে সঠিক ভিডিও ফাইল আসেনি, আবার চেষ্টা করুন।");
+        }
+
+        const videoObjectUrl = URL.createObjectURL(videoBlob);
+        videoPlayer.src = videoObjectUrl;
+        downloadBtn.href = videoObjectUrl;
+
+        resultBox.style.display = "block";
+      } catch (err) {
+        errorBox.innerText = "⚠️ " + err.message;
+        errorBox.style.display = "block";
+      } finally {
+        clearInterval(timerInterval);
+        loaderBox.style.display = "none";
+        genBtn.disabled = false;
+      }
     }
-    return;
-  }
-  // SONG - Worker চেষ্টা, না হইলে ফলব্যাক, Failed to fetch দেখাবো না
-  try{
-    let res=await fetch(WORKER_URL+"/api/generate",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({prompt:"Type: "+curType+", Language: "+lang+", Prompt: "+p})});
-    let data=await res.json();
-    if(data.text){ box.innerText=data.text; return; }
-  }catch(e){}
-  // ফলব্যাক - Worker না চললেও খালি থাকবে না
-  box.innerText = "তোমার প্রম্পট: "+p+"\n\nএই নিয়ে একটা সুন্দর গান/গল্প:\n"+p+" নিয়ে মনের কথা, সুন্দর সুরে গাই...\n\n(Worker এখন কানেক্ট হইতেছে না, তাই ফলব্যাক লেখা দেখাইতেছি। Image/Video ঠিকই চলবে।)";
-}
-</script>
-
-<script>
-// AUTO LOGIN - NO PASSWORD
-localStorage.setItem('palash_ai_user','guest@palash.ai');
-localStorage.setItem('palash_user','guest@palash.ai');
-localStorage.setItem('palash_ai_auto','1');
-window.addEventListener('load',function(){
-  try{
-    var loginBox = document.querySelector('.login-box, #loginModal, #login, .login, .modal');
-    if(loginBox) loginBox.style.display='none';
-    // সব লগইন পপআপ লুকাও
-    document.querySelectorAll('[id*="login"], [class*="login"], [id*="Login"], [class*="Login"]').forEach(function(el){
-      if(el.tagName==='DIV' || el.tagName==='SECTION'){ el.style.display='none'; }
-    });
-    // মেইন কনটেন্ট দেখাও
-    document.querySelectorAll('main, .main, #main, .container, #app').forEach(function(el){ el.style.display='block'; });
-    document.body.classList.add('logged-in');
-    var btn = document.getElementById('loginBtn');
-    if(btn) btn.innerText='Palash Ai';
-  }catch(e){}
-});
-function autoLogin(){ return true; }
-</script>
-<script>(function(){var loc=location.href.replace(/#.*$/,"");var ATTR_NAMES=["data-product-id","data-productid","data-product_id","product-id","productid","product_id","data-source-entity-id","source-entity-id","source_entity_id","data-product","data-metadata","data-meta"];var DATASET_KEYS=["productId","productid","product_id","sourceEntityId","sourceentityid","source_entity_id","product","metadata","meta"];function readProductId(value){if(typeof value!=="string"||value.length===0)return null;if(/^[0-9]{6,}$/.test(value))return value;var match=value.match(/(?:product(?:_|-)?id|source(?:_|-)?entity(?:_|-)?id)["'=:\s]+([0-9]{6,})/i);return match?match[1]:null}function extractProductId(start){for(var node=start;node&&node!==document.body;node=node.parentElement){for(var i=0;i<ATTR_NAMES.length;i++){var attrValue=node.getAttribute&&node.getAttribute(ATTR_NAMES[i]);var attrProductId=readProductId(attrValue);if(attrProductId)return attrProductId}var dataset=node.dataset||null;if(dataset){for(var j=0;j<DATASET_KEYS.length;j++){var dataValue=dataset[DATASET_KEYS[j]];var dataProductId=readProductId(dataValue);if(dataProductId)return dataProductId}}}return null}function isInlineMediaSlotElement(node){return !!(node&&node.getAttribute&&node.getAttribute("data-clippy-inline-media-slot")!==null)}function findInlineMediaSlot(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(isInlineMediaSlotElement(node))return node}return null}function readInlineMediaUrl(node){if(!node)return null;return node.getAttribute&&((node.getAttribute("data-clippy-inline-media-url")||node.getAttribute("data-url")||node.getAttribute("data_url")))||node.href||null}function stripHash(url){return String(url).replace(/#.*$/,"")}function urlsMatch(a,b){if(!a||!b)return false;try{return stripHash(new URL(a,loc).href)===stripHash(new URL(b,loc).href)}catch(){return stripHash(a)===stripHash(b)}}function isFirstPartyReelUrl(value){try{var url=new URL(value,loc);if(url.protocol!=="https:")return false;var host=url.hostname.toLowerCase();var supported=host==="instagram.com"||host.endsWith(".instagram.com")||host==="facebook.com"||host.endsWith(".facebook.com");return supported&&/\/reels?\//i.test(url.pathname)}catch(){return false}}function isInlineMediaUrlClick(node,href){var slot=findInlineMediaSlot(node);if(!slot)return false;var slotUrl=readInlineMediaUrl(slot);if(slotUrl)return urlsMatch(href,slotUrl);return isFirstPartyReelUrl(href)}function findDataHref(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(node.getAttribute){var href=node.getAttribute("data-href")||node.getAttribute("data-url");if(href)return{href:href,node:node}}}return null}var nativeOpen=window.open;window.open=function(url){if(parent!==window&&typeof url==="string"&&/^https?:\/\//.test(url)){if(navigator.userActivation&&navigator.userActivation.isActive)parent.postMessage({type:"ecto:usercontent-link-click",href:url},"");return null}return nativeOpen?nativeOpen.apply(window,arguments):null};document.addEventListener("click",function(e){var target=e.target instanceof Element?e.target:null;if(!target)return;if(parent===window)return;var a=target.closest?target.closest("a[href]"):null;if(a&&a.href&&/^https?:\/\//.test(a.href)&&a.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(a,a.href))return;var productId=extractProductId(target)||extractProductId(a);if(productId){e.preventDefault();parent.postMessage({type:"ecto-artifact-link-click",productId:productId},"");return}e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:a.href},"");return}var dataHref=findDataHref(target);if(dataHref&&/^https?:\/\//.test(dataHref.href)&&dataHref.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(dataHref.node,dataHref.href))return;e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:dataHref.href},"")}},true)})();</script><script>(function(){var FOCUS_TYPE="ecto:artifact-focus-request";var CLOSE_TYPE="ecto:artifact-close-request";function focusArtifactDocument(){var body=document.body;if(!body)return;try{window.focus();}catch(e){}if(!body.hasAttribute("tabindex"))body.setAttribute("tabindex","-1");try{body.focus({preventScroll:true});}catch(e){try{body.focus();}catch(e2){}}}window.addEventListener("message",function(event){if(event.source!==window.parent)return;var data=event.data;if(!data||typeof data!=="object"||data.type!==FOCUS_TYPE)return;if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",focusArtifactDocument,{once:true});return;}focusArtifactDocument();});window.addEventListener("keydown",function(event){if(event.key!=="Escape")return;window.setTimeout(function(){if(event.defaultPrevented)return;window.parent.postMessage({type:CLOSE_TYPE},"*");},0);});})();</script></body>
-
+  </script>
+</body>
 </html>
