@@ -71,7 +71,7 @@ let type='video';
 key.value=localStorage.getItem('gk')||'';
 function setType(t,b){type=t;document.querySelectorAll('button').forEach(x=>x.classList.remove('active'));b.classList.add('active')}
 async function generate(){
-let p=prompt.value.trim(),k=key.value.trim();
+let p=idea.value.trim(),k=key.value.trim();
 if(!k){alert('আগে Gemini API Key বসাও');return}
 if(!p){alert('আগে কিছু লিখো');return}
 localStorage.setItem('gk',k);
