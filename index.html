@@ -80,7 +80,7 @@ result.style.display='block';copyBtn.style.display='none';
 result.innerText='⏳ Palash Ai বানাচ্ছে...';
 let ask={video:'Make one English AI video prompt, 9:16 vertical, 10 seconds, realistic cinematic, from this Bengali idea: '+p+'. Only the prompt.',image:'Make one English AI image prompt from this Bengali idea: '+p+'. Only the prompt.',song:'Write a Bengali song with verse and chorus from this idea: '+p,dance:'Make one English AI dance video prompt, 9:16 vertical, 10 seconds, from this Bengali idea: '+p+'. Only the prompt.'}[type];
 try{
-let r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key='+k,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({contents:[{parts:[{text:ask}]}]})});
+let r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest :generateContent?key='+k,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({contents:[{parts:[{text:ask}]}]})});
 let d=await r.json();
 result.innerText=d.candidates[0].content.parts[0].text;
 copyBtn.style.display='inline-block';
