@@ -29,12 +29,11 @@ label{display:block;text-align:left;max-width:500px;margin:10px auto 0}
 </div>
 <div class="box">
 <input id="key" type="password" placeholder="Gemini API Key বসাও (একবারই)">
-<textarea id="prompt" placeholder="এখানে লিখো..."></textarea><br>
+<textarea id="prompt" placeholder="এখানে লিখো... যেমন: মুরগি আমার সোনার বাংলা গাইছে"></textarea><br>
 <button class="gen" onclick="generate()">✨ Generate</button>
 <p id="result"></p>
 <button id="copyBtn" style="display:none" onclick="navigator.clipboard.writeText(result.innerText);this.innerText='✅ কপি হয়েছে'">📋 কপি করো</button>
 </div>
-
 <div class="box">
 <h2>🤖 Prompt Robot</h2>
 <p>বাংলায় লিখো কী ভিডিও চাও, রোবট ইংরেজি প্রম্পট বানিয়ে দেবে</p>
@@ -66,7 +65,7 @@ label{display:block;text-align:left;max-width:500px;margin:10px auto 0}
 <p id="robotOut"></p>
 <button id="copyBtn2" style="display:none" onclick="navigator.clipboard.writeText(robotOut.innerText);this.innerText='✅ কপি হয়েছে'">📋 কপি করো</button>
 </div>
-<p>© 2026 Palash Ai • Palash Media</p>
+<p>© 2027  Palash Ai • Palash Media</p>
 <script>
 let type='video';
 key.value=localStorage.getItem('gk')||'';
@@ -80,11 +79,12 @@ result.style.display='block';copyBtn.style.display='none';
 result.innerText='⏳ Palash Ai বানাচ্ছে...';
 let ask={video:'Make one English AI video prompt, 9:16 vertical, 10 seconds, realistic cinematic, from this Bengali idea: '+p+'. Only the prompt.',image:'Make one English AI image prompt from this Bengali idea: '+p+'. Only the prompt.',song:'Write a Bengali song with verse and chorus from this idea: '+p,dance:'Make one English AI dance video prompt, 9:16 vertical, 10 seconds, from this Bengali idea: '+p+'. Only the prompt.'}[type];
 try{
-let r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest :generateContent?key='+k,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({contents:[{parts:[{text:ask}]}]})});
+let r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':k},body:JSON.stringify({contents:[{parts:[{text:ask}]}]})});
 let d=await r.json();
+if(d.error){result.innerText='❌ Google বলছে: '+d.error.message;return}
 result.innerText=d.candidates[0].content.parts[0].text;
 copyBtn.style.display='inline-block';
-}catch(e){result.innerText='❌ হয় নাই, Key টা ঠিক আছে কি না দেখো';}
+}catch(e){result.innerText='❌ ইন্টারনেটে সমস্যা, আবার চেষ্টা করো';}
 }
 function robot(){
 if(!scene.value.trim()){alert('আগে লিখো কী ভিডিও চাও');return}
